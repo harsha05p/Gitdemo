@@ -1,2 +1,2 @@
 # Gitdemo
-LINK the github to vscode
+LINK the github to vscode(and learn how to push and pull)
